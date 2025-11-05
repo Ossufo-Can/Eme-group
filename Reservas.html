@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Reservas - Sabor de Moçambique</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Sabor de Moçambique</h1>
+    <nav>
+      <ul>
+        <li><a href="index.html">Início</a></li>
+        <li><a href="sobre.html">Sobre</a></li>
+        <li><a href="menu.html">Menu</a></li>
+        <li><a href="reservas.html" class="active">Reservas</a></li>
+        <li><a href="grupo.html">Elementos do Grupo</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section>
+      <h2>Reservar uma Mesa</h2>
+      <form>
+        <label>Nome completo:</label><input type="text" required><br>
+        <label>E-mail:</label><input type="email" required><br>
+        <label>Telefone:</label><input type="tel" required><br>
+        <label>Data e hora da reserva:</label><input type="datetime-local" required><br>
+        <label>Número de pessoas:</label><input type="number" required><br>
+        <label>Observações:</label><textarea></textarea><br>
+        <p><strong>Opções de Reserva:</strong></p>
+        <label>Mesa ao ar livre:</label>
+        <select><option>Sim</option><option>Não</option></select><br>
+        <label>Área VIP:</label>
+        <select><option>Sim</option><option>Não</option></select><br><br>
+        <button type="submit">Confirmar Reserva</button>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2025 Sabor de Moçambique</p>
+  </footer>
+</body>
+</html>
